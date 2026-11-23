@@ -5,10 +5,55 @@ https://wims.univ-amu.fr/wims/wims.cgi?module=adm/class/classes&lang=fr&type=aut
 # Les documents pour l'oral de vendredi sont dans le répertoire 'oral'
 # Les notes de cours de visio sont dans le répertoire seanceonline/ 
 
+## vendredi 20/11
+Calculs de dérivées première et seconde de $e^{-\frac{x^2}{2\sigma^2} }$
+
+Correction des exercices 2,3 ,8
+
+Utilisation de la calculatrice,
+
+Notes de cours V2 dans /proba
+
+## Lundi 23/11
+Loi binomiale : Espérance et variance (+ rappels généraux)
+Exercice 4.
+Affichage des fonction de masse de loi binomiales
+Observation de la formule de Pascal.
+
+
+### Pour mercredi 25/11
+Apprendre les formules (comme d'hab)
+Exercice 6 + 7 polycopié
+Afficher plusieurs lois binomiales avec l'outil de wims "tables statistiques"
+Etudier avec le corrigé les exercices de bac sur le document
+
+### Pour vendredi
+Rédiger 2 ou 3 exercices de bac du document de cours.  
+
+
+
+### pour lundi 23 novembre
+Fiche wims loi binomiale (commencer).
+Exercices de la fiche polycopiée 4,6
+Sur le document de cours: exercices 1 et 2 p6
 
 ## Vendredi 20/11
-**Proba : Loi de Poisson :** 
+**Oral Proba : Loi de Poisson :** 
 (Lucas, Alexandre F, Clément.)
+  
+Calculs de dérivées première et seconde de $e^{-\frac{x^2}{2\sigma^2} }$
+Correction des exercices
+Notes de cours V2 dans /proba
+
+### pour lundi 23/11
+Exercices de la fiche polycopiée 4,6
+Sur le document de cours: exercices 1 et 2 p6
+
+### pour mercredi 25/11
+Exercices de bac (extraits du document de cours p6)
+
+### pour vendredi 27/11
+Fiche wims loi binomiale
 
 ## Mercredi 18/11
 Coefficients binomiaux; Loi binomiale
